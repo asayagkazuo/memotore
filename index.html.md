@@ -27,14 +27,14 @@
             --calendar-selected: rgba(33, 150, 243, 0.2);  
             --youtube-color: #FF0000;  
         }  
-  
+
         body {  
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;  
             background-color: var(--bg-color);  
             color: var(--text-main);  
             margin: 0; padding: 0; padding-bottom: 90px;  
         }  
-  
+
         header {  
             background-color: var(--card-bg);  
             padding: 12px 15px;  
@@ -47,13 +47,13 @@
         .mode-btn.active[data-mode="hypertrophy"] { background: #2196F3; color: white; }  
         .mode-btn.active[data-mode="diet"] { background: #E91E63; color: white; }  
         .mode-btn.active[data-mode="health"] { background: #4CAF50; color: white; }  
-  
+
         .container { padding: 12px; max-width: 600px; margin: 0 auto; }  
         .card { background-color: var(--card-bg); border-radius: 12px; padding: 15px; margin-bottom: 15px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); border: 1px solid var(--border); }  
-  
+
         .part-selector { display: flex; overflow-x: auto; gap: 8px; margin-bottom: 15px; padding-bottom: 5px; scrollbar-width: none; }  
         .part-btn { background: #fff; color: var(--text-sub); border: 1px solid var(--border); padding: 8px 16px; border-radius: 20px; font-size: 0.85rem; white-space: nowrap; cursor: pointer; }  
-  
+
         .control-panel { display: flex; flex-direction: column; gap: 10px; margin-bottom: 15px; }  
         .select-main { display: flex; gap: 8px; align-items: center; }  
         select { flex: 1; background-color: #f9f9f9; color: var(--text-main); padding: 12px; border: 1px solid var(--border); border-radius: 8px; font-size: 1rem; outline: none; }  
@@ -63,35 +63,35 @@
         .youtube-btn { width: 50px; flex-shrink: 0; color: var(--youtube-color); font-size: 1.4rem; }  
         .recommend-btn { flex: 2; color: var(--primary); font-weight: bold; }  
         .manage-btn { flex: 1; color: var(--text-sub); font-size: 1.1rem; }  
-  
+
         .coach-advice { background: #f9f9f9; border-left: 5px solid var(--primary); padding: 12px; border-radius: 6px; margin-bottom: 15px; font-size: 0.85rem; }  
         .prev-log-area { background: #f0f4f8; padding: 10px; border-radius: 8px; margin-bottom: 15px; font-size: 0.85rem; display: flex; justify-content: space-between; align-items: center; }  
         .copy-btn { background: #fff; border: 1px solid var(--primary); color: var(--primary); padding: 4px 12px; border-radius: 20px; font-size: 0.75rem; font-weight: bold; }  
-  
+
         .set-header { display: grid; grid-template-columns: 28px 28px 25px 1fr 1fr 45px; gap: 6px; margin-bottom: 8px; font-size: 0.65rem; color: var(--text-sub); text-align: center; }  
         .set-row { display: grid; grid-template-columns: 28px 28px 25px 1fr 1fr 45px; gap: 6px; margin-bottom: 10px; align-items: center; }  
         .set-num { color: var(--primary); font-weight: bold; text-align: center; background: #e3f2fd; width: 20px; height: 20px; line-height: 20px; border-radius: 50%; margin: auto; font-size: 0.75rem;}  
           
         .set-copy-btn { border: 1px solid var(--border); background: #fff; border-radius: 4px; cursor: pointer; font-size: 0.6rem; height: 22px; width: 100%; color: var(--text-sub); display: flex; align-items: center; justify-content: center; padding: 0; font-weight: bold;}  
         .set-copy-btn:active { background: #eee; transform: translateY(1px); }  
-  
+
         input[type="number"] { background: #f9f9f9; border: 1px solid var(--border); color: var(--text-main); padding: 10px 5px; border-radius: 8px; text-align: center; font-size: 1.1rem; width: 100%; box-sizing: border-box; }  
         .rm-display { font-size: 0.7rem; color: var(--text-sub); text-align: center; font-family: monospace;}  
           
         .save-btn { width: 100%; background: var(--primary); color: white; border: none; padding: 16px; border-radius: 12px; font-size: 1rem; font-weight: bold; cursor: pointer; }  
-  
+
         .tabs { position: fixed; bottom: 0; width: 100%; background: var(--card-bg); display: flex; border-top: 1px solid var(--border); padding-bottom: env(safe-area-inset-bottom); z-index: 99; }  
         .tab-btn { flex: 1; padding: 12px; background: none; border: none; color: var(--text-sub); font-size: 0.75rem; cursor: pointer; display: flex; flex-direction: column; align-items: center; }  
         .tab-btn.active { color: var(--primary); font-weight: bold; }  
-  
+
         .view-section { display: none; }  
         .view-section.active { display: block; }  
-  
+
         .calendar-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; text-align: center; }  
         .cal-cell { aspect-ratio: 1; display: flex; justify-content: center; align-items: center; border-radius: 10px; font-size: 0.9rem; cursor: pointer; position: relative; background: #f9f9f9; }  
         .cal-cell.today { border: 1px solid var(--primary); color: var(--primary); }  
         .cal-cell.has-log::after { content: ''; width: 4px; height: 4px; background-color: var(--primary); border-radius: 50%; position: absolute; bottom: 4px; }  
-  
+
         .modal-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: var(--overlay-bg); z-index: 999; display: none; justify-content: center; align-items: center; }  
         .modal-content { background: var(--card-bg); width: 85%; max-width: 350px; max-height: 80vh; border-radius: 16px; padding: 20px; overflow-y: auto; }  
         .modal-item { padding: 15px 0; border-bottom: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; cursor: pointer; }  
@@ -118,10 +118,26 @@
         .meal-food-name { font-size: 0.88rem; margin: 2px 0; }  
         .meal-nutrition { font-size: 0.72rem; color: var(--text-sub); }  
         .plan-summary-bar { background: #f0f4f8; border-radius: 8px; padding: 8px 12px; margin-top: 10px; font-size: 0.78rem; color: var(--text-sub); }  
+        /* Diet Tracker */
+        .diet-subnav { display: flex; gap: 6px; margin-bottom: 15px; }
+        .diet-subbtn { flex: 1; padding: 8px 0; border: 1px solid var(--border); background: #fff; border-radius: 8px; font-size: 0.7rem; cursor: pointer; color: var(--text-sub); font-weight: bold; }
+        .diet-subbtn.active { background: #E91E63; color: #fff; border-color: #E91E63; }
+        .diet-sub { display: none; }
+        .diet-sub.active { display: block; }
+        .diet-input-row { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
+        .diet-input-row label { font-size: 0.82rem; color: var(--text-sub); width: 72px; flex-shrink: 0; }
+        .diet-input-row input { flex: 1; width: auto; background: #f9f9f9; border: 1px solid var(--border); color: var(--text-main); padding: 10px 8px; border-radius: 8px; font-size: 1rem; text-align: center; box-sizing: border-box; }
+        .diet-input-row .unit { font-size: 0.82rem; color: var(--text-sub); width: 32px; flex-shrink: 0; }
+        .calorie-bar-bg { background: #f0f0f0; border-radius: 8px; height: 10px; margin: 6px 0; overflow: hidden; }
+        .calorie-bar-fill { height: 100%; border-radius: 8px; background: #E91E63; transition: width 0.4s; }
+        .calorie-summary-row { display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--text-sub); margin-bottom: 4px; }
+        .diet-log-item { padding: 10px 0; border-bottom: 1px solid #f5f5f5; display: flex; justify-content: space-between; align-items: center; }
+        .diet-log-metrics { display: flex; gap: 10px; font-size: 0.82rem; flex-wrap: wrap; margin-top: 3px; }
+        .diet-goal-box { padding: 12px; border-radius: 8px; margin-bottom: 10px; }
     </style>  
 </head>  
 <body>  
-  
+
     <header>  
         <h1 style="margin-bottom:8px; font-size:1.1rem; color:#333;">【MEMOトレ】</h1>  
         <div class="mode-switch">  
@@ -130,7 +146,7 @@
             <button class="mode-btn" data-mode="health" onclick="changeMode('health')">🍀 健康維持</button>  
         </div>  
     </header>  
-  
+
     <div id="view-record" class="view-section active container">  
         <div class="part-selector">  
             <button class="part-btn active" onclick="setPart('胸')">胸</button>  
@@ -140,7 +156,7 @@
             <button class="part-btn" onclick="setPart('腕')">腕</button>  
             <button class="part-btn" onclick="setPart('腹')">腹</button>  
         </div>  
-  
+
         <div class="card">  
             <div class="control-panel">  
                 <div class="select-main">  
@@ -156,12 +172,12 @@
             <div class="coach-advice" id="coachAdvice">  
                 <span id="adviceText">--</span>  
             </div>  
-  
+
             <div class="prev-log-area" id="prevLogArea" style="display:none;">  
                 <div style="font-size: 0.8rem; flex:1;">前回: <span id="prevLogContent" style="font-family:monospace;">--</span></div>  
                 <button class="copy-btn" onclick="copyPreviousLog()">履歴コピー</button>  
             </div>  
-  
+
             <div class="set-header">  
                 <div>W↓</div><div>R↓</div><div>SET</div> <div>KG</div> <div>REPS</div> <div>1RM</div>  
             </div>  
@@ -169,7 +185,7 @@
             <button class="save-btn" id="saveBtn" onclick="saveLog()">トレーニング完了！</button>  
         </div>  
     </div>  
-  
+
     <div id="view-calendar" class="view-section container">  
         <div class="card">  
             <div class="calendar-header">  
@@ -185,71 +201,163 @@
             <div id="dayDetailList" style="font-size:0.85rem;"></div>  
         </div>  
     </div>  
-  
+
     <div id="view-history" class="view-section container">  
         <div class="card">  
             <h3 style="text-align:center; margin-top:0; font-size:0.9rem;">日別 合計負荷量 (kg)</h3>  
             <canvas id="chartCanvas"></canvas>  
         </div>  
         <div id="historyList"></div>  
-    </div>  
+    </div>
 
-    <div id="view-meal" class="view-section container">  
-        <div class="card">  
-            <h3 style="margin-top:0; font-size:1rem;">🍽️ 食事プランジェネレーター</h3>  
-            <p style="font-size:0.82rem; color:var(--text-sub); margin-bottom:15px;">体のデータを入力して、目的に合った食事プランを複数提案します。</p>  
-            <div class="meal-form">  
-                <div class="meal-field">  
-                    <label>体重</label>  
-                    <input type="number" id="m-weight" placeholder="例: 70" step="0.1" oninput="onMealInput()">  
-                    <span class="unit">kg</span>  
-                </div>  
-                <div class="meal-field">  
-                    <label>体脂肪率</label>  
-                    <input type="number" id="m-fat" placeholder="例: 20" step="0.1" oninput="onMealInput()">  
-                    <span class="unit">%</span>  
-                </div>  
-                <div class="meal-field">  
-                    <label>筋肉量</label>  
-                    <input type="number" id="m-muscle" placeholder="体重・体脂肪から自動計算" step="0.1">  
-                    <span class="unit">kg</span>  
-                </div>  
-                <div class="meal-field">  
-                    <label>基礎代謝</label>  
-                    <input type="number" id="m-bmr" placeholder="自動計算（手動入力で上書き可）">  
-                    <span class="unit">kcal</span>  
-                </div>  
-                <div class="meal-field">  
-                    <label>活動レベル</label>  
-                    <select id="m-activity">  
-                        <option value="1.2">低め（デスクワーク）</option>  
-                        <option value="1.375">普通（週1〜3回運動）</option>  
-                        <option value="1.55" selected>活発（週3〜5回運動）</option>  
-                        <option value="1.725">かなり活発（毎日運動）</option>  
-                    </select>  
-                    <span class="unit"></span>  
-                </div>  
-                <div class="meal-field">  
-                    <label>目的</label>  
-                    <select id="m-goal">  
-                        <option value="hypertrophy">💪 筋肥大</option>  
-                        <option value="diet">🔥 シェイプアップ</option>  
-                        <option value="health">🍀 健康維持</option>  
-                    </select>  
-                    <span class="unit"></span>  
-                </div>  
-            </div>  
-            <div class="calc-info" id="calcInfo"></div>  
-            <button class="meal-gen-btn" onclick="generateMealPlans()">🍽️ 食事プランを提案する</button>  
-        </div>  
-        <div id="mealPlanResults"></div>  
-    </div>  
+    <div id="view-diet" class="view-section container">
+        <div class="diet-subnav">
+            <button class="diet-subbtn active" id="dietsub-log" onclick="switchDietTab('log')">📝 記録</button>
+            <button class="diet-subbtn" id="dietsub-chart" onclick="switchDietTab('chart')">📊 グラフ</button>
+            <button class="diet-subbtn" id="dietsub-goal" onclick="switchDietTab('goal')">🎯 目標</button>
+            <button class="diet-subbtn" id="dietsub-meal" onclick="switchDietTab('meal')">🍽️ 食事プラン</button>
+        </div>
+
+        <div id="diet-log" class="diet-sub active">
+            <div class="card">
+                <h3 style="margin-top:0; font-size:1rem;">📋 今日の記録</h3>
+                <div class="diet-input-row">
+                    <label>体重</label>
+                    <input type="number" id="d-weight" placeholder="68.5" step="0.1" oninput="updateCalorieSummary()">
+                    <span class="unit">kg</span>
+                </div>
+                <div class="diet-input-row">
+                    <label>体脂肪率</label>
+                    <input type="number" id="d-fat" placeholder="20.0" step="0.1">
+                    <span class="unit">%</span>
+                </div>
+                <hr style="border:none; border-top:1px solid var(--border); margin:12px 0;">
+                <p style="font-size:0.82rem; color:var(--text-sub); margin:0 0 10px;">今日のカロリー摂取量</p>
+                <div class="diet-input-row">
+                    <label>🌅 朝食</label>
+                    <input type="number" id="d-kcal-b" placeholder="0" oninput="updateCalorieSummary()">
+                    <span class="unit">kcal</span>
+                </div>
+                <div class="diet-input-row">
+                    <label>☀️ 昼食</label>
+                    <input type="number" id="d-kcal-l" placeholder="0" oninput="updateCalorieSummary()">
+                    <span class="unit">kcal</span>
+                </div>
+                <div class="diet-input-row">
+                    <label>🌙 夕食</label>
+                    <input type="number" id="d-kcal-d" placeholder="0" oninput="updateCalorieSummary()">
+                    <span class="unit">kcal</span>
+                </div>
+                <div class="diet-input-row">
+                    <label>🍪 間食</label>
+                    <input type="number" id="d-kcal-s" placeholder="0" oninput="updateCalorieSummary()">
+                    <span class="unit">kcal</span>
+                </div>
+                <div id="calorie-progress-area" style="margin:12px 0;">
+                    <div class="calorie-summary-row">
+                        <span>合計: <b id="kcal-total-display">0</b> kcal</span>
+                        <span>目標: <b id="kcal-goal-display">未設定</b> kcal</span>
+                    </div>
+                    <div class="calorie-bar-bg"><div class="calorie-bar-fill" id="calorie-bar" style="width:0%"></div></div>
+                    <div style="text-align:right; font-size:0.75rem; color:var(--text-sub);">残り: <span id="kcal-remaining">--</span> kcal</div>
+                </div>
+                <button class="save-btn" onclick="saveDietLog()" style="background:#E91E63;">記録を保存</button>
+            </div>
+            <div class="card">
+                <h3 style="margin-top:0; font-size:1rem;">📅 最近の記録</h3>
+                <div id="diet-recent-list"><p style="color:var(--text-sub); font-size:0.85rem; text-align:center;">記録がありません</p></div>
+            </div>
+        </div>
+
+        <div id="diet-chart" class="diet-sub">
+            <div class="card">
+                <h3 style="text-align:center; margin-top:0; font-size:0.9rem;">⚖️ 体重推移 (kg)</h3>
+                <canvas id="weightChart"></canvas>
+            </div>
+            <div class="card">
+                <h3 style="text-align:center; margin-top:0; font-size:0.9rem;">🍽️ カロリー推移 (kcal/日)</h3>
+                <canvas id="calorieChart"></canvas>
+            </div>
+        </div>
+
+        <div id="diet-goal" class="diet-sub">
+            <div class="card">
+                <h3 style="margin-top:0; font-size:1rem;">🎯 目標設定</h3>
+                <div class="diet-input-row">
+                    <label>目標体重</label>
+                    <input type="number" id="d-goal-weight" placeholder="65.0" step="0.1">
+                    <span class="unit">kg</span>
+                </div>
+                <div class="diet-input-row">
+                    <label>目標kcal</label>
+                    <input type="number" id="d-goal-kcal" placeholder="2000">
+                    <span class="unit">kcal/日</span>
+                </div>
+                <button class="save-btn" onclick="saveDietGoal()" style="background:#E91E63;">目標を保存</button>
+            </div>
+            <div class="card" id="diet-goal-status" style="display:none;">
+                <h3 style="margin-top:0; font-size:1rem;">📊 達成状況</h3>
+                <div id="diet-goal-status-content"></div>
+            </div>
+        </div>
+
+        <div id="diet-meal" class="diet-sub">
+            <div class="card">
+                <h3 style="margin-top:0; font-size:1rem;">🍽️ 食事プランジェネレーター</h3>
+                <p style="font-size:0.82rem; color:var(--text-sub); margin-bottom:15px;">体のデータを入力して、目的に合った食事プランを複数提案します。</p>
+                <div class="meal-form">
+                    <div class="meal-field">
+                        <label>体重</label>
+                        <input type="number" id="m-weight" placeholder="例: 70" step="0.1" oninput="onMealInput()">
+                        <span class="unit">kg</span>
+                    </div>
+                    <div class="meal-field">
+                        <label>体脂肪率</label>
+                        <input type="number" id="m-fat" placeholder="例: 20" step="0.1" oninput="onMealInput()">
+                        <span class="unit">%</span>
+                    </div>
+                    <div class="meal-field">
+                        <label>筋肉量</label>
+                        <input type="number" id="m-muscle" placeholder="体重・体脂肪から自動計算" step="0.1">
+                        <span class="unit">kg</span>
+                    </div>
+                    <div class="meal-field">
+                        <label>基礎代謝</label>
+                        <input type="number" id="m-bmr" placeholder="自動計算（手動入力で上書き可）">
+                        <span class="unit">kcal</span>
+                    </div>
+                    <div class="meal-field">
+                        <label>活動レベル</label>
+                        <select id="m-activity">
+                            <option value="1.2">低め（デスクワーク）</option>
+                            <option value="1.375">普通（週1〜3回運動）</option>
+                            <option value="1.55" selected>活発（週3〜5回運動）</option>
+                            <option value="1.725">かなり活発（毎日運動）</option>
+                        </select>
+                        <span class="unit"></span>
+                    </div>
+                    <div class="meal-field">
+                        <label>目的</label>
+                        <select id="m-goal">
+                            <option value="hypertrophy">💪 筋肥大</option>
+                            <option value="diet">🔥 シェイプアップ</option>
+                            <option value="health">🍀 健康維持</option>
+                        </select>
+                        <span class="unit"></span>
+                    </div>
+                </div>
+                <div class="calc-info" id="calcInfo"></div>
+                <button class="meal-gen-btn" onclick="generateMealPlans()">🍽️ 食事プランを提案する</button>
+            </div>
+            <div id="mealPlanResults"></div>
+        </div>
+    </div>
 
     <div class="tabs">  
         <button class="tab-btn active" id="tab-record" onclick="switchTab('record')"><span>📝</span>記録</button>  
         <button class="tab-btn" id="tab-calendar" onclick="switchTab('calendar')"><span>📅</span>カレンダー</button>  
         <button class="tab-btn" id="tab-history" onclick="switchTab('history')"><span>📈</span>分析</button>  
-        <button class="tab-btn" id="tab-meal" onclick="switchTab('meal')"><span>🍽️</span>食事</button>  
+        <button class="tab-btn" id="tab-diet" onclick="switchTab('diet')"><span>⚖️</span>ダイエット</button>  
     </div>  
   
     <div id="manageModal" class="modal-overlay">  
@@ -270,19 +378,27 @@
     </div>  
   
     <script>  
-        // (中略: 前回の全スクリプトをここに入れてください。sw.jsの登録コードも忘れずに)  
         if ('serviceWorker' in navigator) {  
             navigator.serviceWorker.register('sw.js')  
                 .then(() => console.log('Service Worker Registered'));  
         }  
           
-        // 以前のスクリプト本体をここに貼り付け  
         const DB_EX = 'workout_ex_final_pwa';  
-        const DB_LOGS = 'workout_logs_final_pwa';  
+        const DB_LOGS = 'workout_logs_final_pwa';
+        const DB_DIET = 'diet_logs';
+        const DB_DIET_GOAL = 'diet_goal';
         const aiKnowledgeBase = { '胸': ['ベンチプレス','ダンベルプレス','インクラインベンチ','ダンベルフライ','チェストプレス','ケーブルクロスオーバー','ディップス'], '背中': ['デッドリフト','ラットプルダウン','ベントオーバーロウ','懸垂','シーテッドロウ','フェイスプル'], '脚': ['スクワット','レッグプレス','レッグエクステンション','レッグカール','ブルガリアンスクワット','ランジ'], '肩': ['ショルダープレス','サイドレイズ','フロントレイズ','リアデルト','アップライトロウ','アーノルドプレス'], '腕': ['アームカール','ハンマーカール','トライセプスエクステンション','フレンチプレス','プレスダウン'], '腹': ['クランチ','レッグレイズ','アブローラー','プランク','バイシクルクランチ'] };  
         const coach = { hypertrophy: { name:'筋肥大', color:'#2196F3', advice:'8〜12回で限界がくる重量設定が最高に効果的です！' }, diet: { name:'シェイプ', color:'#E91E63', advice:'15〜20回でインターバルを30秒に！脂肪を燃やしましょう。' }, health: { name:'健康維持', color:'#4CAF50', advice:'10〜15回で無理なく。フォームを意識しましょう。' } };  
-        let currentPart = '胸'; let currentMode = 'hypertrophy'; let currentDate = new Date(); let myChart = null;  
-        document.addEventListener('DOMContentLoaded', () => { if(!localStorage.getItem(DB_EX)) { const initialUserList = {}; for(let key in aiKnowledgeBase) { initialUserList[key] = aiKnowledgeBase[key].slice(0, 3); } localStorage.setItem(DB_EX, JSON.stringify(initialUserList)); } initInputRows(); const days = ['日','月','火','水','木','金','土']; document.getElementById('calendarGridHeader').innerHTML = days.map(d=>`<div style="font-size:0.75rem; color:#888;">${d}</div>`).join(''); setPart('胸'); updateAdviceUI(); });  
+        let currentPart = '胸'; let currentMode = 'hypertrophy'; let currentDate = new Date(); let myChart = null;
+        let weightChart = null; let calorieChart = null;
+
+        document.addEventListener('DOMContentLoaded', () => {
+            if(!localStorage.getItem(DB_EX)) { const initialUserList = {}; for(let key in aiKnowledgeBase) { initialUserList[key] = aiKnowledgeBase[key].slice(0, 3); } localStorage.setItem(DB_EX, JSON.stringify(initialUserList)); }
+            initInputRows();
+            const days = ['日','月','火','水','木','金','土']; document.getElementById('calendarGridHeader').innerHTML = days.map(d=>`<div style="font-size:0.75rem; color:#888;">${d}</div>`).join('');
+            setPart('胸'); updateAdviceUI(); loadDietGoal();
+        });
+
         function copyWeight(idx) { const val = document.querySelector(`.w-in[data-idx="${idx-1}"]`).value; if (val) { const target = document.querySelector(`.w-in[data-idx="${idx}"]`); target.value = val; calc(target); } }  
         function copyReps(idx) { const val = document.querySelector(`.r-in[data-idx="${idx-1}"]`).value; if (val) { document.querySelector(`.r-in[data-idx="${idx}"]`).value = val; calc(document.querySelector(`.r-in[data-idx="${idx}"]`)); } }  
         function initInputRows() { let html = ''; for(let i=1; i<=5; i++) { const weightBtn = (i > 1) ? `<button class="set-copy-btn" onclick="copyWeight(${i})">W↓</button>` : '<div></div>'; const repsBtn = (i > 1) ? `<button class="set-copy-btn" onclick="copyReps(${i})">R↓</button>` : '<div></div>'; html += `<div class="set-row">${weightBtn}${repsBtn}<div class="set-num">${i}</div><input type="number" class="w-in" data-idx="${i}" oninput="calc(this)" placeholder="-"><input type="number" class="r-in" data-idx="${i}" oninput="calc(this)" placeholder="-"><div class="rm-display" id="rm-${i}">-</div></div>`; } document.getElementById('inputRows').innerHTML = html; }  
@@ -294,7 +410,7 @@
         function saveLog() { const ex = document.getElementById('exerciseSelect').value; let sets = []; for(let i=1; i<=5; i++){ const w = document.querySelector(`.w-in[data-idx="${i}"]`).value; const r = document.querySelector(`.r-in[data-idx="${i}"]`).value; if(w && r) sets.push({w:Number(w), r:Number(r)}); } if(!sets.length) return alert('記録を入力してください'); const log = { id:Date.now(), ts:Date.now(), date:new Date().toLocaleDateString(), ex, part:currentPart, sets }; const logs = JSON.parse(localStorage.getItem(DB_LOGS)) || []; logs.unshift(log); localStorage.setItem(DB_LOGS, JSON.stringify(logs)); alert('保存しました！'); loadPreviousLog(); }  
         function loadPreviousLog() { const ex = document.getElementById('exerciseSelect').value; const logs = JSON.parse(localStorage.getItem(DB_LOGS)) || []; const prev = logs.find(l => l.ex === ex); const area = document.getElementById('prevLogArea'); if(prev) { area.style.display = 'flex'; document.getElementById('prevLogContent').innerText = prev.sets.map(s=>`${s.w}×${s.r}`).join(', '); document.getElementById('prevLogContent').dataset.json = JSON.stringify(prev.sets); } else { area.style.display = 'none'; } document.querySelectorAll('input').forEach(i => i.value = ''); document.querySelectorAll('.rm-display').forEach(d => d.innerText = '-'); }  
         function copyPreviousLog() { const json = document.getElementById('prevLogContent').dataset.json; if(!json) return; JSON.parse(json).forEach((s, i) => { if(i < 5) { const w = document.querySelector(`.w-in[data-idx="${i+1}"]`); const r = document.querySelector(`.r-in[data-idx="${i+1}"]`); w.value = s.w; r.value = s.r; calc(w); } }); }  
-        function switchTab(name) { document.querySelectorAll('.view-section').forEach(v => v.classList.remove('active')); document.querySelectorAll('.tab-btn').forEach(b => { b.classList.remove('active'); b.style.color = ''; }); document.getElementById(`view-${name}`).classList.add('active'); const btn = document.getElementById(`tab-${name}`); btn.classList.add('active'); btn.style.color = coach[currentMode].color; if(name==='history') updateChart(); if(name==='calendar') renderCalendar(); }  
+        function switchTab(name) { document.querySelectorAll('.view-section').forEach(v => v.classList.remove('active')); document.querySelectorAll('.tab-btn').forEach(b => { b.classList.remove('active'); b.style.color = ''; }); document.getElementById(`view-${name}`).classList.add('active'); const btn = document.getElementById(`tab-${name}`); btn.classList.add('active'); btn.style.color = coach[currentMode].color; if(name==='history') updateChart(); if(name==='calendar') renderCalendar(); if(name==='diet') { renderDietRecent(); updateCalorieSummary(); } }  
         function renderCalendar() { const y = currentDate.getFullYear(), m = currentDate.getMonth(); document.getElementById('calendarTitle').innerText = `${y}年 ${m+1}月`; const start = new Date(y, m, 1).getDay(); const len = new Date(y, m+1, 0).getDate(); const logs = JSON.parse(localStorage.getItem(DB_LOGS)) || []; const body = document.getElementById('calendarBody'); body.innerHTML = ''; for(let i=0; i<start; i++) body.appendChild(document.createElement('div')); for(let d=1; d<=len; d++) { const cell = document.createElement('div'); cell.className = 'cal-cell'; cell.innerText = d; const has = logs.some(l => { const dt = new Date(l.ts); return dt.getFullYear()===y && dt.getMonth()===m && dt.getDate()===d; }); if(has) cell.classList.add('has-log'); cell.onclick = () => { document.querySelectorAll('.cal-cell').forEach(c=>c.classList.remove('selected')); cell.classList.add('selected'); const target = logs.filter(l => { const dt = new Date(l.ts); return dt.getFullYear()===y && dt.getMonth()===m && dt.getDate()===d; }); document.getElementById('dayDetailList').innerHTML = target.map(l=>`<div style="padding:8px 0; border-bottom:1px solid #eee;"><b>${l.ex}</b><br><small>${l.sets.map(s=>s.w+'×'+s.r).join(', ')}</small></div>`).join('') || '記録なし'; }; body.appendChild(cell); } }  
         function changeMonth(n) { currentDate.setMonth(currentDate.getMonth()+n); renderCalendar(); }  
         function updateChart() { const ctx = document.getElementById('chartCanvas'); const logs = JSON.parse(localStorage.getItem(DB_LOGS)) || []; const dataMap = {}; logs.forEach(l => { dataMap[l.date] = (dataMap[l.date]||0) + l.sets.reduce((a,s)=>a+(s.w*s.r), 0); }); const labels = Object.keys(dataMap).sort((a,b)=>new Date(a)-new Date(b)); if(myChart) myChart.destroy(); myChart = new Chart(ctx, { type:'line', data:{ labels, datasets:[{ label:'負荷(kg)', data:labels.map(l=>dataMap[l]), borderColor:coach[currentMode].color, tension:0.3, fill:true, backgroundColor:coach[currentMode].color+'22' }] }, options:{ plugins:{legend:{display:false}}, scales:{y:{beginAtZero:true}} } }); const list = document.getElementById('historyList'); list.innerHTML = logs.map(l=>`<div style="padding:10px; border-bottom:1px solid #eee; font-size:0.85rem;">${l.date} <b>${l.ex}</b> <small>${l.sets.map(s=>s.w+'×'+s.r).join(' ')}</small></div>`).join(''); }  
@@ -418,7 +534,6 @@
         function generateMealPlans() {  
             const w = parseFloat(document.getElementById('m-weight').value);  
             const f = parseFloat(document.getElementById('m-fat').value);  
-            const muscleIn = parseFloat(document.getElementById('m-muscle').value);  
             const bmrIn = parseFloat(document.getElementById('m-bmr').value);  
             const activity = parseFloat(document.getElementById('m-activity').value);  
             const goal = document.getElementById('m-goal').value;  
@@ -469,7 +584,161 @@
             const results = document.getElementById('mealPlanResults');  
             results.innerHTML = html;  
             setTimeout(function(){ results.scrollIntoView({behavior:'smooth'}); }, 100);  
-        }  
+        }
+
+        // ============ Diet Tracker ============
+        function loadDietGoal() {
+            const goal = JSON.parse(localStorage.getItem(DB_DIET_GOAL)) || {};
+            if (goal.kcal) document.getElementById('d-goal-kcal').value = goal.kcal;
+            if (goal.weight) document.getElementById('d-goal-weight').value = goal.weight;
+            updateCalorieSummary();
+        }
+
+        function updateCalorieSummary() {
+            const b = parseFloat(document.getElementById('d-kcal-b').value) || 0;
+            const l = parseFloat(document.getElementById('d-kcal-l').value) || 0;
+            const d = parseFloat(document.getElementById('d-kcal-d').value) || 0;
+            const s = parseFloat(document.getElementById('d-kcal-s').value) || 0;
+            const total = b + l + d + s;
+            document.getElementById('kcal-total-display').textContent = total;
+            const goal = JSON.parse(localStorage.getItem(DB_DIET_GOAL)) || {};
+            const goalKcal = goal.kcal;
+            const remaining = document.getElementById('kcal-remaining');
+            const bar = document.getElementById('calorie-bar');
+            if (goalKcal) {
+                document.getElementById('kcal-goal-display').textContent = goalKcal;
+                const pct = Math.min(Math.round(total / goalKcal * 100), 100);
+                bar.style.width = pct + '%';
+                const rem = goalKcal - total;
+                remaining.textContent = rem >= 0 ? rem : '超過 ' + Math.abs(rem);
+                bar.style.background = rem < 0 ? '#FF5252' : '#E91E63';
+            } else {
+                document.getElementById('kcal-goal-display').textContent = '未設定';
+                remaining.textContent = '--';
+                bar.style.width = '0%';
+            }
+        }
+
+        function saveDietLog() {
+            const weight = parseFloat(document.getElementById('d-weight').value) || null;
+            const fat = parseFloat(document.getElementById('d-fat').value) || null;
+            const kcal_b = parseFloat(document.getElementById('d-kcal-b').value) || 0;
+            const kcal_l = parseFloat(document.getElementById('d-kcal-l').value) || 0;
+            const kcal_d = parseFloat(document.getElementById('d-kcal-d').value) || 0;
+            const kcal_s = parseFloat(document.getElementById('d-kcal-s').value) || 0;
+            const total = kcal_b + kcal_l + kcal_d + kcal_s;
+            if (!weight && total === 0) { alert('体重またはカロリーを入力してください'); return; }
+            const today = new Date().toLocaleDateString('ja-JP');
+            const logs = JSON.parse(localStorage.getItem(DB_DIET)) || [];
+            const filtered = logs.filter(function(l) { return l.date !== today; });
+            filtered.unshift({ id: Date.now(), ts: Date.now(), date: today, weight: weight, fat: fat, kcal_b: kcal_b, kcal_l: kcal_l, kcal_d: kcal_d, kcal_s: kcal_s, total: total });
+            localStorage.setItem(DB_DIET, JSON.stringify(filtered));
+            alert('保存しました！');
+            renderDietRecent();
+        }
+
+        function renderDietRecent() {
+            const logs = JSON.parse(localStorage.getItem(DB_DIET)) || [];
+            const list = document.getElementById('diet-recent-list');
+            if (!logs.length) {
+                list.innerHTML = '<p style="color:var(--text-sub); font-size:0.85rem; text-align:center;">記録がありません</p>';
+                return;
+            }
+            list.innerHTML = logs.slice(0, 10).map(function(l) {
+                return '<div class="diet-log-item">' +
+                    '<div>' +
+                        '<div style="font-size:0.78rem; color:var(--text-sub);">' + l.date + '</div>' +
+                        '<div class="diet-log-metrics">' +
+                            (l.weight ? '<span>⚖️ ' + l.weight + 'kg</span>' : '') +
+                            (l.fat ? '<span>📊 ' + l.fat + '%</span>' : '') +
+                            (l.total ? '<span style="color:#E91E63;">🍽️ ' + l.total + 'kcal</span>' : '') +
+                        '</div>' +
+                    '</div>' +
+                    '<button onclick="deleteDietLog(' + l.id + ')" style="color:#FF5252; border:none; background:none; font-size:1.1rem; cursor:pointer; padding:4px;">🗑️</button>' +
+                '</div>';
+            }).join('');
+        }
+
+        function deleteDietLog(id) {
+            if (!confirm('削除しますか？')) return;
+            const logs = JSON.parse(localStorage.getItem(DB_DIET)) || [];
+            localStorage.setItem(DB_DIET, JSON.stringify(logs.filter(function(l) { return l.id !== id; })));
+            renderDietRecent();
+        }
+
+        function saveDietGoal() {
+            const weight = parseFloat(document.getElementById('d-goal-weight').value) || null;
+            const kcal = parseFloat(document.getElementById('d-goal-kcal').value) || null;
+            if (!kcal && !weight) { alert('目標を入力してください'); return; }
+            localStorage.setItem(DB_DIET_GOAL, JSON.stringify({ weight: weight, kcal: kcal }));
+            alert('目標を保存しました！');
+            updateCalorieSummary();
+            renderGoalStatus();
+        }
+
+        function renderGoalStatus() {
+            const goal = JSON.parse(localStorage.getItem(DB_DIET_GOAL)) || {};
+            const logs = JSON.parse(localStorage.getItem(DB_DIET)) || [];
+            const statusEl = document.getElementById('diet-goal-status');
+            const contentEl = document.getElementById('diet-goal-status-content');
+            if (!goal.weight && !goal.kcal) { statusEl.style.display = 'none'; return; }
+            statusEl.style.display = 'block';
+            const latestWithWeight = logs.find(function(l) { return l.weight; });
+            let html = '';
+            if (goal.weight && latestWithWeight) {
+                const diff = (latestWithWeight.weight - goal.weight).toFixed(1);
+                html += '<div class="diet-goal-box" style="background:#fce4ec; margin-bottom:10px;">' +
+                    '<div style="font-size:0.85rem; color:var(--text-sub);">目標体重: <b>' + goal.weight + 'kg</b> &nbsp;｜&nbsp; 現在: <b>' + latestWithWeight.weight + 'kg</b></div>' +
+                    '<div style="font-size:1.1rem; font-weight:bold; margin-top:6px; color:' + (diff <= 0 ? '#4CAF50' : '#E91E63') + ';">' +
+                        (diff <= 0 ? '🎉 目標達成！' : 'あと ' + diff + 'kg') +
+                    '</div>' +
+                '</div>';
+            }
+            if (goal.kcal) {
+                const recent = logs.filter(function(l) { return l.total; }).slice(0, 7);
+                if (recent.length) {
+                    const avg = Math.round(recent.reduce(function(a, l) { return a + l.total; }, 0) / recent.length);
+                    html += '<div class="diet-goal-box" style="background:#f9f9f9;">' +
+                        '<div style="font-size:0.85rem; color:var(--text-sub);">目標: <b>' + goal.kcal + 'kcal/日</b> &nbsp;｜&nbsp; 直近' + recent.length + '日平均: <b>' + avg + 'kcal</b></div>' +
+                        '<div style="font-size:1.1rem; font-weight:bold; margin-top:6px; color:' + (avg <= goal.kcal ? '#4CAF50' : '#FF5252') + ';">' +
+                            (avg <= goal.kcal ? '🎉 目標カロリー内！' : avg - goal.kcal + 'kcal オーバー') +
+                        '</div>' +
+                    '</div>';
+                }
+            }
+            contentEl.innerHTML = html || '<p style="color:var(--text-sub); font-size:0.85rem;">記録がまだありません</p>';
+        }
+
+        function switchDietTab(tab) {
+            document.querySelectorAll('.diet-sub').forEach(function(s) { s.classList.remove('active'); });
+            document.querySelectorAll('.diet-subbtn').forEach(function(b) { b.classList.remove('active'); });
+            document.getElementById('diet-' + tab).classList.add('active');
+            document.getElementById('dietsub-' + tab).classList.add('active');
+            if (tab === 'chart') renderDietCharts();
+            if (tab === 'log') renderDietRecent();
+            if (tab === 'goal') renderGoalStatus();
+        }
+
+        function renderDietCharts() {
+            const allLogs = JSON.parse(localStorage.getItem(DB_DIET)) || [];
+            const logs = allLogs.slice().reverse();
+            const labels = logs.map(function(l) { return l.date; });
+            const weights = logs.map(function(l) { return l.weight || null; });
+            const calories = logs.map(function(l) { return l.total || null; });
+            const goal = JSON.parse(localStorage.getItem(DB_DIET_GOAL)) || {};
+
+            const wCtx = document.getElementById('weightChart');
+            if (weightChart) weightChart.destroy();
+            const weightDatasets = [{ label: '体重(kg)', data: weights, borderColor: '#E91E63', tension: 0.3, fill: true, backgroundColor: '#E91E6318', spanGaps: true, pointRadius: 4 }];
+            if (goal.weight) weightDatasets.push({ label: '目標(' + goal.weight + 'kg)', data: labels.map(function() { return goal.weight; }), borderColor: '#4CAF50', borderDash: [6,4], fill: false, pointRadius: 0, tension: 0 });
+            weightChart = new Chart(wCtx, { type: 'line', data: { labels: labels, datasets: weightDatasets }, options: { plugins: { legend: { display: true, labels: { boxWidth: 12, font: { size: 11 } } } }, scales: { y: { beginAtZero: false } } } });
+
+            const cCtx = document.getElementById('calorieChart');
+            if (calorieChart) calorieChart.destroy();
+            const calDatasets = [{ label: 'カロリー(kcal)', data: calories, backgroundColor: '#E91E6330', borderColor: '#E91E63', borderWidth: 1 }];
+            if (goal.kcal) calDatasets.push({ type: 'line', label: '目標(' + goal.kcal + 'kcal)', data: labels.map(function() { return goal.kcal; }), borderColor: '#FF5722', borderDash: [6,4], fill: false, pointRadius: 0, tension: 0 });
+            calorieChart = new Chart(cCtx, { type: 'bar', data: { labels: labels, datasets: calDatasets }, options: { plugins: { legend: { display: true, labels: { boxWidth: 12, font: { size: 11 } } } }, scales: { y: { beginAtZero: true } } } });
+        }
     </script>  
 </body>  
 </html>  
